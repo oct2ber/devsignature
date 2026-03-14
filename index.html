@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dev Signature — Living by Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Sora:wght@200;300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░░ CURSOR ░░░ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ░░░ LOADER ░░░ -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-brand">Dev Signature</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ░░░ NAVIGATION ░░░ -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">Dev Signature</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#collections" class="nav-link">Collections</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#testimonials" class="nav-link">Stories</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <span class="theme-icon sun">☀</span>
+        <span class="theme-icon moon">◑</span>
+      </button>
+      <a href="#" class="nav-cta">Visit Showroom</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ░░░ MOBILE MENU ░░░ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#collections" class="mobile-link">Collections</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#testimonials" class="mobile-link">Stories</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+    <p class="mobile-tagline">Living by Design</p>
+  </div>
+
+  <!-- ░░░ HERO ░░░ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-text">Dev Signature</div>
+    <div class="hero-content">
+      <div class="hero-label reveal-up">New Collection 2026</div>
+      <h1 class="hero-title reveal-up">
+        Furniture<br /><em>born from</em><br />silence.
+      </h1>
+      <p class="hero-sub reveal-up">
+        Each piece is an exercise in restraint — <br />
+        where form follows feeling.
+      </p>
+      <div class="hero-actions reveal-up">
+        <a href="#collections" class="btn-primary">Explore Collection</a>
+        <a href="#about" class="btn-ghost">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-3d" id="hero3d">
+      <canvas id="heroCanvas"></canvas>
+      <div class="hero-3d-hint">
+        <span>⟳</span> Drag to rotate · Scroll to zoom
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ░░░ MARQUEE ░░░ -->
+  <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <span>Artisanal Craft</span><span>·</span>
+      <span>Timeless Design</span><span>·</span>
+      <span>Sustainable Materials</span><span>·</span>
+      <span>Handcrafted Luxury</span><span>·</span>
+      <span>Nordic Heritage</span><span>·</span>
+      <span>Artisanal Craft</span><span>·</span>
+      <span>Timeless Design</span><span>·</span>
+      <span>Sustainable Materials</span><span>·</span>
+      <span>Handcrafted Luxury</span><span>·</span>
+      <span>Nordic Heritage</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- ░░░ FEATURED COLLECTIONS ░░░ -->
+  <section class="collections" id="collections">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Curated Selection</span>
+        <h2 class="section-title">Our Collections</h2>
+        <p class="section-sub">Furniture that holds your stories.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs reveal-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="seating">Seating</button>
+        <button class="filter-btn" data-filter="tables">Tables</button>
+        <button class="filter-btn" data-filter="storage">Storage</button>
+        <button class="filter-btn" data-filter="lighting">Lighting</button>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="products-grid" id="productsGrid">
+
+        <div class="product-card" data-category="seating">
+          <div class="product-image-wrap">
+            <div class="product-3d-mini" data-shape="chair" data-color="#c4a882"></div>
+            <div class="product-overlay">
+              <button class="overlay-btn quick-view" data-id="1">Quick View</button>
+              <button class="overlay-btn wishlist">♡ Save</button>
+            </div>
+            <span class="product-badge">New</span>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Seating</div>
+            <h3 class="product-name">Husk Lounge Chair</h3>
+            <div class="product-footer">
+              <span class="product-price">₹1,24,000</span>
+              <button class="add-cart-btn">+ Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card featured" data-category="tables">
+          <div class="product-image-wrap">
+            <div class="product-3d-mini" data-shape="table" data-color="#8b7355"></div>
+            <div class="product-overlay">
+              <button class="overlay-btn quick-view" data-id="2">Quick View</button>
+              <button class="overlay-btn wishlist">♡ Save</button>
+            </div>
+            <span class="product-badge bestseller">Bestseller</span>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Tables</div>
+            <h3 class="product-name">Arc Dining Table</h3>
+            <div class="product-footer">
+              <span class="product-price">₹2,18,000</span>
+              <button class="add-cart-btn">+ Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="seating">
+          <div class="product-image-wrap">
+            <div class="product-3d-mini" data-shape="sofa" data-color="#b5a090"></div>
+            <div class="product-overlay">
+              <button class="overlay-btn quick-view" data-id="3">Quick View</button>
+              <button class="overlay-btn wishlist">♡ Save</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Seating</div>
+            <h3 class="product-name">Dune Modular Sofa</h3>
+            <div class="product-footer">
+              <span class="product-price">₹3,86,000</span>
+              <button class="add-cart-btn">+ Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="storage">
+          <div class="product-image-wrap">
+            <div class="product-3d-mini" data-shape="shelf" data-color="#7a6a5a"></div>
+            <div class="product-overlay">
+              <button class="overlay-btn quick-view" data-id="4">Quick View</button>
+              <button class="overlay-btn wishlist">♡ Save</button>
+            </div>
+            <span class="product-badge">Limited</span>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Storage</div>
+            <h3 class="product-name">Strata Wall Unit</h3>
+            <div class="product-footer">
+              <span class="product-price">₹1,72,000</span>
+              <button class="add-cart-btn">+ Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="lighting">
+          <div class="product-image-wrap">
+            <div class="product-3d-mini" data-shape="lamp" data-color="#d4b896"></div>
+            <div class="product-overlay">
+              <button class="overlay-btn quick-view" data-id="5">Quick View</button>
+              <button class="overlay-btn wishlist">♡ Save</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Lighting</div>
+            <h3 class="product-name">Orb Pendant Light</h3>
+            <div class="product-footer">
+              <span class="product-price">₹48,000</span>
+              <button class="add-cart-btn">+ Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="tables">
+          <div class="product-image-wrap">
+            <div class="product-3d-mini" data-shape="sidetable" data-color="#9e8a76"></div>
+            <div class="product-overlay">
+              <button class="overlay-btn quick-view" data-id="6">Quick View</button>
+              <button class="overlay-btn wishlist">♡ Save</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Tables</div>
+            <h3 class="product-name">Pebble Side Table</h3>
+            <div class="product-footer">
+              <span class="product-price">₹64,000</span>
+              <button class="add-cart-btn">+ Add</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ ABOUT ░░░ -->
+  <section class="about" id="about">
+    <div class="about-visual">
+      <div class="about-3d-scene" id="about3d"></div>
+      <div class="about-stat-cards">
+        <div class="stat-card glass reveal-up">
+          <span class="stat-num" data-count="28">0</span>
+          <span class="stat-label">Years Crafting</span>
+        </div>
+        <div class="stat-card glass reveal-up">
+          <span class="stat-num" data-count="340">0</span>
+          <span class="stat-label">Unique Pieces</span>
+        </div>
+        <div class="stat-card glass reveal-up">
+          <span class="stat-num" data-count="12">0</span>
+          <span class="stat-label">Countries</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-content">
+      <span class="section-label reveal-up">Our Philosophy</span>
+      <h2 class="about-title reveal-up">
+        We make rooms<br /><em>breathe.</em>
+      </h2>
+      <p class="about-text reveal-up">
+        Founded in 1998 in Jaipur, Dev Signature emerged from a belief that furniture
+        should not be acquired — it should be chosen. We work with artisans
+        across Rajasthan and Scandinavia, marrying ancient joinery with
+        contemporary sensibility.
+      </p>
+      <p class="about-text reveal-up">
+        Every grain of wood carries memory. Every curve holds intention.
+        We design for those who understand the difference.
+      </p>
+      <div class="about-features reveal-up">
+        <div class="feature-item">
+          <span class="feature-icon">◈</span>
+          <span>Ethically sourced teak &amp; walnut</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">◈</span>
+          <span>10-year craftsmanship warranty</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">◈</span>
+          <span>Custom atelier commissions</span>
+        </div>
+      </div>
+      <a href="#contact" class="btn-primary reveal-up">Commission a Piece</a>
+    </div>
+  </section>
+
+  <!-- ░░░ TESTIMONIALS ░░░ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Client Stories</span>
+        <h2 class="section-title">Lived in, <em>loved.</em></h2>
+      </div>
+      <div class="testimonials-track-wrapper">
+        <div class="testimonials-track" id="testimonialsTrack">
+
+          <div class="testimonial-card glass">
+            <div class="testimonial-quote">"</div>
+            <p>The Husk Chair has become the centre of our living room and our conversations. A month in, we still stop to look at it.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:#c4a882"></div>
+              <div>
+                <strong>Priya Mehta</strong>
+                <span>Mumbai, India</span>
+              </div>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+
+          <div class="testimonial-card glass">
+            <div class="testimonial-quote">"</div>
+            <p>We commissioned a dining table and the team was extraordinary. The craftsmanship is unlike anything available in any showroom.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:#8b7355"></div>
+              <div>
+                <strong>James Holloway</strong>
+                <span>London, UK</span>
+              </div>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+
+          <div class="testimonial-card glass">
+            <div class="testimonial-quote">"</div>
+            <p>Dev Signature understood my vision before I could even articulate it. The piece they created is a true heirloom. I'm still in awe.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:#9e8a76"></div>
+              <div>
+                <strong>Amara Diallo</strong>
+                <span>Paris, France</span>
+              </div>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+
+          <div class="testimonial-card glass">
+            <div class="testimonial-quote">"</div>
+            <p>The Dune Sofa transDev Signatured our open-plan apartment. The proportions are perfect — it defines the space without dominating it.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:#7a6a5a"></div>
+              <div>
+                <strong>Tanaka Yoshi</strong>
+                <span>Tokyo, Japan</span>
+              </div>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+
+        </div>
+        <button class="testimonial-nav prev" id="tPrev">←</button>
+        <button class="testimonial-nav next" id="tNext">→</button>
+      </div>
+      <div class="testimonial-dots" id="tDots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ NEWSLETTER ░░░ -->
+  <section class="newsletter" id="contact">
+    <div class="newsletter-inner glass reveal-up">
+      <div class="newsletter-content">
+        <span class="section-label">Stay Close</span>
+        <h2 class="newsletter-title">Receive our <em>curation.</em></h2>
+        <p>New arrivals, atelier stories, and design notes — delivered softly.</p>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <div class="form-group">
+          <input type="text" placeholder="Your name" class="form-input" required />
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Your email address" class="form-input" required />
+        </div>
+        <button type="submit" class="btn-primary form-submit">
+          <span>Subscribe</span>
+          <span class="submit-arrow">→</span>
+        </button>
+      </form>
+      <div class="form-success" id="formSuccess">
+        <span class="success-check">✓</span>
+        <p>Welcome to the Dev Signature world.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ FOOTER ░░░ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">Dev Signature</div>
+        <p class="footer-tagline">Living by Design</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">Ig</a>
+          <a href="#" aria-label="Pinterest">Pt</a>
+          <a href="#" aria-label="Houzz">Hz</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <a href="#">Seating</a>
+          <a href="#">Tables</a>
+          <a href="#">Storage</a>
+          <a href="#">Lighting</a>
+          <a href="#">Outdoor</a>
+        </div>
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <a href="#">Our Story</a>
+          <a href="#">Artisans</a>
+          <a href="#">Sustainability</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#">Custom Orders</a>
+          <a href="#">Interior Design</a>
+          <a href="#">White Glove Delivery</a>
+          <a href="#">Care Guide</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="#">Showroom, Jaipur</a>
+          <a href="mailto:hello@Dev Signature.in">hello@Dev Signature.in</a>
+          <a href="tel:+911234567890">+91 12345 67890</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Dev Signature. All rights reserved.</span>
+      <span>Handcrafted with intention.</span>
+    </div>
+  </footer>
+
+  <!-- ░░░ QUICK VIEW MODAL ░░░ -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal glass" id="modal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-3d" id="modal3d"></div>
+      <div class="modal-info">
+        <span class="modal-category">Seating</span>
+        <h3 class="modal-name">Husk Lounge Chair</h3>
+        <p class="modal-desc">Hand-sculpted in sustainably sourced teak with hand-stitched natural leather upholstery. Each piece is unique — a slight variation in grain is the mark of genuine craft.</p>
+        <div class="modal-meta">
+          <div class="meta-item"><span>Material</span><strong>Teak + Leather</strong></div>
+          <div class="meta-item"><span>Dimensions</span><strong>82 × 74 × 90 cm</strong></div>
+          <div class="meta-item"><span>Lead Time</span><strong>6–8 weeks</strong></div>
+        </div>
+        <div class="modal-footer">
+          <span class="modal-price">₹1,24,000</span>
+          <button class="btn-primary">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ░░░ CART NOTIFICATION ░░░ -->
+  <div class="cart-toast" id="cartToast">
+    <span>✓</span> Added to your selections
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
